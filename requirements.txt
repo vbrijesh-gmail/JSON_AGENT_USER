@@ -1,0 +1,4 @@
+json-agent
+google-generativeai
+requests
+python-dotenv
